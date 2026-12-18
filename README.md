@@ -1,2 +1,2 @@
 # prime_demo
-First GitHub interface
+First GitHub interface.
